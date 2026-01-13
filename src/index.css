@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+.ant-btn-primary {
+  background-color: #16a34a !important;
+  border-color: #16a34a !important;
+}
+
+.ant-btn-primary:hover,
+.ant-btn-primary:focus {
+  background-color: #15803d !important;
+  border-color: #15803d !important;
+}
+
+.ant-btn-primary.ant-btn-link {
+  color: #16a34a !important;
+}
+
+.ant-btn-primary.ant-btn-link:hover {
+  color: #15803d !important;
+}
